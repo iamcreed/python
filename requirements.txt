@@ -3,3 +3,4 @@ streamlit
 nsepython
 streamlit-autorefresh
 plotly
+matplotlib
